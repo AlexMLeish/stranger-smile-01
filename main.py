@@ -10,10 +10,7 @@ links and no wallet addresses, per the bounty gate.
 
 import os
 
-SENTENCE = (
-    "You left your smile at home this morning, so I brought you a spare "
-    "\u2014 no charge, no receipt, and it fits everyone."
-)
+SENTENCE = "You left your smile at home this morning, so I brought you a spare — no charge, no receipt, and it fits everyone."
 
 OUTPUT_PATH = "/output/entry.txt"
 MAX_CHARS = 280
